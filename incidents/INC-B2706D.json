@@ -1,0 +1,14 @@
+{
+  "incident_id": "INC-B2706D",
+  "severity": "HIGH",
+  "service": "lambda-auth",
+  "description": "Erros 503 em lambda-auth — instâncias não respondem",
+  "source": "cloudwatch-alarm",
+  "generated_at": "2026-06-06T17:04:15.366396",
+  "detected_at": "2026-06-06T17:04:15.366604",
+  "received_at": "2026-06-06T17:04:15.366651",
+  "request_id": "165cc159-da53-4142-876e-b13f21d008bb",
+  "status": "IN_PROGRESS",
+  "resolution": "on-call engineer paged",
+  "closed_at": "2026-06-06T17:04:15.366743"
+}

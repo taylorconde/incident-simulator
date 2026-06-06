@@ -1,0 +1,14 @@
+{
+  "incident_id": "INC-BB88B1",
+  "severity": "LOW",
+  "service": "lambda-checkout",
+  "description": "Uso de storage de lambda-checkout acima de 70%",
+  "source": "cloudwatch-alarm",
+  "generated_at": "2026-06-06T17:04:15.366493",
+  "detected_at": "2026-06-06T17:04:15.368265",
+  "received_at": "2026-06-06T17:04:15.368309",
+  "request_id": "4577be3a-8418-4bb0-a6aa-e9d0f1ddf5a6",
+  "status": "RESOLVED",
+  "resolution": "auto-remediation applied",
+  "closed_at": "2026-06-06T17:04:15.368381"
+}

@@ -1,0 +1,14 @@
+{
+  "incident_id": "INC-E94E2F",
+  "severity": "CRITICAL",
+  "service": "lambda-auth",
+  "description": "Timeout em cascata nas Lambdas de lambda-auth",
+  "source": "cloudwatch-alarm",
+  "generated_at": "2026-06-06T17:04:15.366505",
+  "detected_at": "2026-06-06T17:04:15.368637",
+  "received_at": "2026-06-06T17:04:15.368680",
+  "request_id": "04f23da9-b361-488e-b4c8-fec177b53872",
+  "status": "IN_PROGRESS",
+  "resolution": "war room opened",
+  "closed_at": "2026-06-06T17:04:15.368749"
+}

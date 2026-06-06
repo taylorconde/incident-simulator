@@ -1,0 +1,14 @@
+{
+  "incident_id": "INC-A648E3",
+  "severity": "HIGH",
+  "service": "dynamo-users",
+  "description": "Latência p99 de dynamo-users acima de 5000ms",
+  "source": "cloudwatch-alarm",
+  "generated_at": "2026-06-06T17:04:15.366517",
+  "detected_at": "2026-06-06T17:04:15.369122",
+  "received_at": "2026-06-06T17:04:15.369166",
+  "request_id": "2e9008a6-6ffd-4679-b48a-5512f1196ef3",
+  "status": "IN_PROGRESS",
+  "resolution": "on-call engineer paged",
+  "closed_at": "2026-06-06T17:04:15.369244"
+}
